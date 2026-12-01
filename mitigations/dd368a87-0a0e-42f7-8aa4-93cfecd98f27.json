@@ -1,6 +1,0 @@
-{
-  "title": "Centralised audit logging",
-  "status": "Not Applicable",
-  "description": "Log all authentication events, privilege changes, and data access to a tamper-resistant centralised store.",
-  "clauses": []
-}
