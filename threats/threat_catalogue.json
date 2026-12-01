@@ -14,7 +14,10 @@
       ],
       "briefDescription": "Attacker intercepts unencrypted traffic between client and server to read or alter sensitive data.",
       "hash": "0431fc23e9dab7ea84b3eb739dc83d6410f4ec857dc8cd39030df90e08f38d44",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "39f02807-4dde-4d52-b328-af97ed437ab3",
@@ -30,7 +33,10 @@
       ],
       "briefDescription": "Attacker supplies crafted input that is concatenated into a SQL query, allowing data to be read, modified or deleted.",
       "hash": "ec939e5087b897ccb0f9f99dc509063ec812193fcf9c8e1133895f2cecf4653c",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "6fafa558-ba43-4002-898e-ec27d4bb4974",
@@ -45,7 +51,10 @@
       ],
       "briefDescription": "Attacker uses username and password pairs leaked from other breaches to log in as legitimate users.",
       "hash": "6a8dec17b84b5c4e3bf2d9fb393c97b68503100e26581ed266856429c762879b",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "4e56542f-12e7-49f1-a82b-ed624a7f1196",
@@ -61,7 +70,9 @@
       ],
       "briefDescription": "Attacker injects script into pages viewed by other users, allowing session theft or actions performed on their behalf.",
       "hash": "90527d7b43bbfcf3cf7d874a4194bcbf1a1a2a50cebc51359656feafa985e9a7",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "00d5cb0f-f8cf-41bc-ace6-3da855199f75",
@@ -76,7 +87,9 @@
       ],
       "briefDescription": "A user performs a privileged or destructive action and later denies it, with no reliable record to prove otherwise.",
       "hash": "ff9f6a2afcb5ceb3fe4131ec9f8c1324aefc7a64335923c4b175c8fa1334d889",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "6911b950-12df-4ce3-9698-a62d1e936f20",
@@ -92,7 +105,10 @@
       ],
       "briefDescription": "Attacker gains access to an admin account or admin-only functionality and uses it to take control of the system.",
       "hash": "cba771ee553c7ca4a6319fd127efa2d9060c4bfbc12da6d19c8b8e1f3578b258",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "8392bdee-b3d5-465f-8da8-32bd297b1b90",
@@ -122,7 +138,9 @@
       ],
       "briefDescription": "Test entry only. References one real mitigation and one id that does not exist, to check the missing-reference display.",
       "hash": "017a586d5002813a7c63c05c9ff146db1823e4daf59fbc0cb9da2194f376ec68",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
     },
     {
       "id": "22790fc3-56b1-4a31-8606-2bd8a198ec6f",
@@ -138,7 +156,10 @@
       ],
       "briefDescription": "Attacker steals a session cookie over an insecure channel or via script injection and replays it to impersonate the user.",
       "hash": "a4f792c38e5374dc61a3e9109ece3cc8f687e979461c1f027a207fb9d8212938",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "2a5d5009-5ebf-4b08-bef3-576342dc3322",
@@ -154,7 +175,10 @@
       ],
       "briefDescription": "Attacker tricks an administrator into entering their credentials on a lookalike login page, then uses them to sign in.",
       "hash": "1bbd36b22d2e5dad55f0b1c689402d47ab420f7036de78a8d2aea05780b35752",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "2592e4b9-8b04-48c0-9966-887517256d34",
@@ -169,7 +193,10 @@
       ],
       "briefDescription": "Attacker repeatedly guesses passwords for a known username until one succeeds.",
       "hash": "1549f14cd084adb8fc3c65051701cb772218b726e19eb6141b24c652f006a44f",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "f30de9e2-aa61-472e-a02d-5de5d5f0df94",
@@ -185,7 +212,9 @@
       ],
       "briefDescription": "Attacker modifies hidden form fields, query strings or request bodies to change prices, quantities or record ids the server trusts.",
       "hash": "5845eb4d587315d63c1a027234a6806ea78057c320ca8ea51dc80ece805ea02d",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "666cf3ad-eb54-493c-911a-21aab91e73d5",
@@ -201,7 +230,9 @@
       ],
       "briefDescription": "Attacker on the network path modifies API responses or payloads between services before they reach their destination.",
       "hash": "ca296744b8fd36a3129c49196b49d8b1383cc28fdd194063c8f4a7e1ff1ebb87",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
     },
     {
       "id": "b857fa3a-422a-4ba1-a933-5294d55230d2",
@@ -217,7 +248,10 @@
       ],
       "briefDescription": "Attacker supplies operator objects or crafted JSON in place of expected values, altering the meaning of a document database query.",
       "hash": "92acadb9fabe4e143baf0b7dd0a65a2af60073454a1a2a82dc59420bbbee5f41",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "b300fa8f-9a79-472e-9006-0102abe1d0e3",
@@ -233,7 +267,10 @@
       ],
       "briefDescription": "A privileged insider erases or edits log entries to cover up unauthorised activity.",
       "hash": "3f04212dbd83aa42c523cee57f248a0d95a1dbfb723e002b6923cdd118c46cff",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439",
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4"
+      ]
     },
     {
       "id": "1345df4b-f0b6-4ed2-93d9-a0ef15d7e1a8",
@@ -249,7 +286,9 @@
       ],
       "briefDescription": "Security-relevant settings are changed without any record of who made the change or when, preventing investigation.",
       "hash": "dbd04d509fc10fccdf7caa92087b42771b2d65cb9eca2403cf067066cbebcff1",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "2caf8213-f9de-481a-bd82-c1bc07d9e815",
@@ -265,7 +304,9 @@
       ],
       "briefDescription": "Personal or financial data is sent over unencrypted HTTP, where anyone on the same network can read it.",
       "hash": "c1fa14be08ae881626456f0ea54484d87ff6dc0a481a8800b4bba47c87415e9b",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
     },
     {
       "id": "c6cc4252-f0cf-46f2-a8ed-9264f2948621",
@@ -281,7 +322,10 @@
       ],
       "briefDescription": "Attacker uses an injection flaw to extract tables of user records, password hashes or other stored secrets.",
       "hash": "28f3dacae534a44c4decfb8507602c9f1e82b0b63dcb72085e8c11595a17679b",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     },
     {
       "id": "c68bedcf-fb87-4e35-ba74-042ff6952e4f",
@@ -297,7 +341,9 @@
       ],
       "briefDescription": "A crafted link reflects attacker script into the page, which reads data from the page and sends it to an attacker-controlled server.",
       "hash": "dd8df19a2c28bcefb8174cdd8c9291aa6e0a7ab64748c5d4d0ec3f7d952f67f3",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "a4d8ec69-c250-4fd7-b708-f76afd67b60d",
@@ -313,7 +359,10 @@
       ],
       "briefDescription": "Attacker submits input that produces very slow database queries or regular expressions, tying up server resources.",
       "hash": "0dc550b508d2748986f9c5949209dfcb1921255e9911588531d3670b55db6fff",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73",
+        "474432bb-adea-4b96-9086-27e16a296471"
+      ]
     },
     {
       "id": "9813c841-2263-4b9a-a24d-5e083099addc",
@@ -329,7 +378,10 @@
       ],
       "briefDescription": "Attacker exploits an injection flaw to execute commands or queries with the permissions of the application's service account.",
       "hash": "3866f8864b446681cd4f217fe2f1b4f6cd59cca62b9f4df568c385ce15000fd8",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
     },
     {
       "id": "3a3a59fb-8cdf-4ac8-936c-02a2c816fae2",
@@ -345,7 +397,10 @@
       ],
       "briefDescription": "Attacker compromises a single-factor login for a user with elevated permissions and inherits all of their access.",
       "hash": "03bc723f8f256d8902f1bba72fb4114e89355079b7aa118b9236eda8154ad507",
-      "mitigationRefs": []
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
     }
   ]
 }
