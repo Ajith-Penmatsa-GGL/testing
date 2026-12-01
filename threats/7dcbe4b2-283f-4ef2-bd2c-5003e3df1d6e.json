@@ -9,5 +9,7 @@
     "privacy"
   ],
   "description": "Personal or financial data is sent over unencrypted HTTP, where anyone on the same network can read it.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "b68bf372-262c-4b09-934b-e9b298fb43a1"
+  ]
 }
