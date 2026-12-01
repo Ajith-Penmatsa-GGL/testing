@@ -9,5 +9,7 @@
     "configuration"
   ],
   "description": "Security-relevant settings are changed without any record of who made the change or when, preventing investigation.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+  ]
 }
