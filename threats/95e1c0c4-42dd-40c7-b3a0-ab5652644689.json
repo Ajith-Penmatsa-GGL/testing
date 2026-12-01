@@ -9,5 +9,8 @@
     "injection"
   ],
   "description": "Attacker supplies crafted input that is concatenated into a SQL query, allowing data to be read, modified or deleted.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "474432bb-adea-4b96-9086-27e16a296471",
+    "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+  ]
 }
