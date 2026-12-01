@@ -9,7 +9,5 @@
     "injection"
   ],
   "description": "A crafted link reflects attacker script into the page, which reads data from the page and sends it to an attacker-controlled server.",
-  "mitigationRefs": [
-    "7785d3ad-956a-4e23-98d7-e9a429c62995"
-  ]
+  "mitigationRefs": []
 }
