@@ -1,4 +1,4 @@
-[
+{"standards" : [
   {
     "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
     "name": "PCI DSS v4"
@@ -35,4 +35,4 @@
     "id": "41cdcd37-fd80-454e-8cdf-3ff3e3ea0ee4",
     "name": "EU GDPR"
   }
-]
+]}
