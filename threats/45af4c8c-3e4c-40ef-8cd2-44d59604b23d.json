@@ -9,5 +9,8 @@
     "injection"
   ],
   "description": "Attacker supplies operator objects or crafted JSON in place of expected values, altering the meaning of a document database query.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "474432bb-adea-4b96-9086-27e16a296471",
+    "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+  ]
 }
