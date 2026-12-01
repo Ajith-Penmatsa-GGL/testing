@@ -8,7 +8,5 @@
     "audit"
   ],
   "description": "A user performs a privileged or destructive action and later denies it, with no reliable record to prove otherwise.",
-  "mitigationRefs": [
-    "35cc4cfa-c3c0-4271-83bd-875025c09b93"
-  ]
+  "mitigationRefs": []
 }
