@@ -22,6 +22,13 @@
       "description": "This threat model has been provided by the OWASP Threat Model Cookbook:\nthreat-model-cookbook/Flow Diagram/cryptocurrency-wallet",
       "tags": [],
       "modelRef": "80692827-9e72-4cb7-83e1-cd682132d703"
+    },
+    {
+      "id": "83652523-3f3c-4940-96b9-546ff984b451",
+      "name": "Testing MItigations-2",
+      "description": "testing mitigation cascade delete",
+      "tags": [],
+      "modelRef": "12a9edd9-52e6-4939-b4e0-e52d02f17854"
     }
   ]
 }
