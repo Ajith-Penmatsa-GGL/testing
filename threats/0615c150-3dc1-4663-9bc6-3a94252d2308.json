@@ -9,5 +9,8 @@
     "injection"
   ],
   "description": "Attacker uses an injection flaw to extract tables of user records, password hashes or other stored secrets.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "474432bb-adea-4b96-9086-27e16a296471",
+    "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+  ]
 }
