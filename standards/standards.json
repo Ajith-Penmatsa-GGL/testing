@@ -39,6 +39,10 @@
     {
       "id": "cbb07bfc-cbdf-4624-8993-fa03ffdcf33d",
       "name": "HIPAA"
+    },
+    {
+      "id": "0ec03170-2e18-4777-85d7-f3486319bc07",
+      "name": "ISO 27001"
     }
   ]
 }
