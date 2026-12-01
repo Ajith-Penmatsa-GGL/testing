@@ -9,5 +9,7 @@
     "transport"
   ],
   "description": "Attacker on the network path modifies API responses or payloads between services before they reach their destination.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "b68bf372-262c-4b09-934b-e9b298fb43a1"
+  ]
 }
