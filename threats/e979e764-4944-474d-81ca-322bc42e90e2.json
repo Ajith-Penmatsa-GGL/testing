@@ -9,5 +9,8 @@
     "authentication"
   ],
   "description": "Attacker steals a session cookie over an insecure channel or via script injection and replays it to impersonate the user.",
-  "mitigationRefs": []
+  "mitigationRefs": [
+    "b68bf372-262c-4b09-934b-e9b298fb43a1",
+    "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+  ]
 }
