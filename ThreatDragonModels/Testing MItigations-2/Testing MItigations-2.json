@@ -6,7 +6,10 @@
     "description": "testing mitigation cascade delete",
     "id": 0,
     "requiredStandards": [
-      "ISO 27001"
+      "ISO 27001",
+      "PCI DSS v4",
+      "SOC 2 Type II",
+      "CIS Controls v8"
     ]
   },
   "detail": {
@@ -254,7 +257,7 @@
                           "clause": "A03:2021"
                         }
                       ],
-                      "mandatory": false
+                      "mandatory": true
                     },
                     {
                       "mitigationId": "c93d8c10-818a-495c-ae5b-2abf23388163",
