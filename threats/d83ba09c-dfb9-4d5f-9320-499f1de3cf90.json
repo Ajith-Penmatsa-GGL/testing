@@ -1,0 +1,15 @@
+{
+  "title": "Reflected script leaks user data to attacker",
+  "modelType": "STRIDE",
+  "type": "Information disclosure",
+  "severity": "Medium",
+  "score": "",
+  "tags": [
+    "web",
+    "injection"
+  ],
+  "description": "A crafted link reflects attacker script into the page, which reads data from the page and sends it to an attacker-controlled server.",
+  "mitigationRefs": [
+    "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+  ]
+}
