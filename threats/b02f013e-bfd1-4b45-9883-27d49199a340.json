@@ -1,0 +1,16 @@
+{
+  "title": "Man-in-the-middle attack",
+  "modelType": "STRIDE",
+  "type": "Information disclosure",
+  "score": "",
+  "severity": "High",
+  "tags": [
+    "network",
+    "transport"
+  ],
+  "description": "Attacker intercepts unencrypted traffic between client and server to read or alter sensitive data.",
+  "mitigationRefs": [
+    "b68bf372-262c-4b09-934b-e9b298fb43a1",
+    "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+  ]
+}
