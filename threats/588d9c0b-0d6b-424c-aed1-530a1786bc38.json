@@ -1,0 +1,15 @@
+{
+  "title": "Data altered in transit",
+  "modelType": "STRIDE",
+  "type": "Tampering",
+  "severity": "High",
+  "score": "",
+  "tags": [
+    "network",
+    "transport"
+  ],
+  "description": "Attacker on the network path modifies API responses or payloads between services before they reach their destination.",
+  "mitigationRefs": [
+    "b68bf372-262c-4b09-934b-e9b298fb43a1"
+  ]
+}
