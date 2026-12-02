@@ -1,3 +1,406 @@
 {
-  "catalogue": []
+  "catalogue": [
+    {
+      "id": "3c1c43b4-b8e7-4df4-81cc-2cab6a7574cd",
+      "threatRef": "b02f013e-bfd1-4b45-9883-27d49199a340",
+      "title": "Man-in-the-middle attack",
+      "modelType": "STRIDE",
+      "type": "Information disclosure",
+      "score": "",
+      "severity": "High",
+      "tags": [
+        "network",
+        "transport"
+      ],
+      "briefDescription": "Attacker intercepts unencrypted traffic between client and server to read or alter sensitive data.",
+      "hash": "0431fc23e9dab7ea84b3eb739dc83d6410f4ec857dc8cd39030df90e08f38d44",
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "c76dcff5-00eb-463e-86eb-84684637e92e",
+      "threatRef": "b425d01d-6638-4595-a3e4-52474163b9e6",
+      "title": "SQL injection",
+      "modelType": "STRIDE",
+      "type": "Tampering",
+      "severity": "Critical",
+      "score": "",
+      "tags": [
+        "database",
+        "injection"
+      ],
+      "briefDescription": "Attacker supplies crafted input that is concatenated into a SQL query, allowing data to be read, modified or deleted.",
+      "hash": "ec939e5087b897ccb0f9f99dc509063ec812193fcf9c8e1133895f2cecf4653c",
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "2ba6236c-ffc8-4794-9de1-8eb11e027b90",
+      "threatRef": "5ff4a2d9-f08a-4126-aabd-c1edf6476021",
+      "title": "Credential stuffing",
+      "modelType": "STRIDE",
+      "type": "Spoofing",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "authentication"
+      ],
+      "briefDescription": "Attacker uses username and password pairs leaked from other breaches to log in as legitimate users.",
+      "hash": "6a8dec17b84b5c4e3bf2d9fb393c97b68503100e26581ed266856429c762879b",
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "3e1cbf7a-6854-41fb-a26e-02f74c8e24d3",
+      "threatRef": "8904cc69-7e54-4115-ac0d-393876efd8ad",
+      "title": "Cross-site scripting",
+      "modelType": "STRIDE",
+      "type": "Tampering",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "web",
+        "injection"
+      ],
+      "briefDescription": "Attacker injects script into pages viewed by other users, allowing session theft or actions performed on their behalf.",
+      "hash": "90527d7b43bbfcf3cf7d874a4194bcbf1a1a2a50cebc51359656feafa985e9a7",
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "03cf7664-f296-4fbe-bd64-a03c2b15f102",
+      "threatRef": "9735a6bf-9afb-4515-85d4-4024ea3c6b34",
+      "title": "User denies performing a sensitive action",
+      "modelType": "STRIDE",
+      "type": "Repudiation",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "audit"
+      ],
+      "briefDescription": "A user performs a privileged or destructive action and later denies it, with no reliable record to prove otherwise.",
+      "hash": "ff9f6a2afcb5ceb3fe4131ec9f8c1324aefc7a64335923c4b175c8fa1334d889",
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "e71c8e9b-c604-4561-8b89-cc3482a5072d",
+      "threatRef": "b08d5d4b-1080-4316-8c33-fd1d03082a90",
+      "title": "Privilege escalation through admin panel",
+      "modelType": "STRIDE",
+      "type": "Elevation of privilege",
+      "severity": "Critical",
+      "score": "",
+      "tags": [
+        "authorization",
+        "admin"
+      ],
+      "briefDescription": "Attacker gains access to an admin account or admin-only functionality and uses it to take control of the system.",
+      "hash": "cba771ee553c7ca4a6319fd127efa2d9060c4bfbc12da6d19c8b8e1f3578b258",
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "d72d318f-4f2a-4122-944f-6ef83b052173",
+      "threatRef": "20cbac9b-6ad7-4360-8caa-149b0f82ab8e",
+      "title": "Resource exhaustion via unbounded requests",
+      "modelType": "STRIDE",
+      "type": "Denial of service",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "availability"
+      ],
+      "briefDescription": "Attacker sends a high volume of expensive requests to exhaust CPU, memory or connections and make the service unavailable.",
+      "hash": "cfc396cc19e38e04aa10a293734eee8afb84284e4eafb6f9e35411e94d4df59a",
+      "mitigationRefs": []
+    },
+    {
+      "id": "d35d1abe-fe11-4642-a5ac-a21b403fc8d1",
+      "threatRef": "4906e10a-1eb2-46cd-b54e-e13e4b7634cb",
+      "title": "TEST - threat with a deleted mitigation",
+      "modelType": "STRIDE",
+      "type": "Denial of service",
+      "severity": "Low",
+      "score": "",
+      "tags": [
+        "test"
+      ],
+      "briefDescription": "Test entry only. References one real mitigation and one id that does not exist, to check the missing-reference display.",
+      "hash": "017a586d5002813a7c63c05c9ff146db1823e4daf59fbc0cb9da2194f376ec68",
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
+    },
+    {
+      "id": "72f4615a-e3c9-4f89-9c33-838bfee7d06d",
+      "threatRef": "dc83401d-0e1d-405b-8e91-e7c6ff6dba60",
+      "title": "Session hijacking via stolen cookie",
+      "modelType": "STRIDE",
+      "type": "Spoofing",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "session",
+        "authentication"
+      ],
+      "briefDescription": "Attacker steals a session cookie over an insecure channel or via script injection and replays it to impersonate the user.",
+      "hash": "a4f792c38e5374dc61a3e9109ece3cc8f687e979461c1f027a207fb9d8212938",
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "652cf8e1-1dfa-4cb1-bf8c-ae99be3b2604",
+      "threatRef": "c0201676-b818-4ae8-b6b4-da723dd9449f",
+      "title": "Phishing for administrator credentials",
+      "modelType": "STRIDE",
+      "type": "Spoofing",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "authentication",
+        "social-engineering"
+      ],
+      "briefDescription": "Attacker tricks an administrator into entering their credentials on a lookalike login page, then uses them to sign in.",
+      "hash": "1bbd36b22d2e5dad55f0b1c689402d47ab420f7036de78a8d2aea05780b35752",
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "9f4cada1-359a-427d-9563-31c8b2de98c9",
+      "threatRef": "7653dc72-314a-4b03-908e-ff301b074324",
+      "title": "Brute-force login attempts",
+      "modelType": "STRIDE",
+      "type": "Spoofing",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "authentication"
+      ],
+      "briefDescription": "Attacker repeatedly guesses passwords for a known username until one succeeds.",
+      "hash": "1549f14cd084adb8fc3c65051701cb772218b726e19eb6141b24c652f006a44f",
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "461bb685-5c42-4393-8159-eda02b3dfde0",
+      "threatRef": "d2f0bba9-c6c8-4196-b164-eca2b2b6d5ae",
+      "title": "Parameter tampering in client requests",
+      "modelType": "STRIDE",
+      "type": "Tampering",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "web",
+        "input"
+      ],
+      "briefDescription": "Attacker modifies hidden form fields, query strings or request bodies to change prices, quantities or record ids the server trusts.",
+      "hash": "5845eb4d587315d63c1a027234a6806ea78057c320ca8ea51dc80ece805ea02d",
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "b3d1bc4d-bfbb-401e-8233-476db10041b4",
+      "threatRef": "588d9c0b-0d6b-424c-aed1-530a1786bc38",
+      "title": "Data altered in transit",
+      "modelType": "STRIDE",
+      "type": "Tampering",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "network",
+        "transport"
+      ],
+      "briefDescription": "Attacker on the network path modifies API responses or payloads between services before they reach their destination.",
+      "hash": "ca296744b8fd36a3129c49196b49d8b1383cc28fdd194063c8f4a7e1ff1ebb87",
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
+    },
+    {
+      "id": "b2c79168-d3bb-4c84-ae57-843733484798",
+      "threatRef": "a4c4c626-fdad-4934-8b04-47bc594b74e4",
+      "title": "NoSQL injection",
+      "modelType": "STRIDE",
+      "type": "Tampering",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "database",
+        "injection"
+      ],
+      "briefDescription": "Attacker supplies operator objects or crafted JSON in place of expected values, altering the meaning of a document database query.",
+      "hash": "92acadb9fabe4e143baf0b7dd0a65a2af60073454a1a2a82dc59420bbbee5f41",
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "5106ee8c-56a0-42cb-aa6e-6243e59851d0",
+      "threatRef": "c1a35875-7434-423d-8451-01b71fc02fc7",
+      "title": "Audit logs deleted or altered by an insider",
+      "modelType": "STRIDE",
+      "type": "Repudiation",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "audit",
+        "insider"
+      ],
+      "briefDescription": "A privileged insider erases or edits log entries to cover up unauthorised activity.",
+      "hash": "3f04212dbd83aa42c523cee57f248a0d95a1dbfb723e002b6923cdd118c46cff",
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439",
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4"
+      ]
+    },
+    {
+      "id": "a2438b0c-f684-47f8-b94b-fdc87308e9d7",
+      "threatRef": "21e8439d-f653-4862-87c2-d53aed335245",
+      "title": "No record of configuration changes",
+      "modelType": "STRIDE",
+      "type": "Repudiation",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "audit",
+        "configuration"
+      ],
+      "briefDescription": "Security-relevant settings are changed without any record of who made the change or when, preventing investigation.",
+      "hash": "dbd04d509fc10fccdf7caa92087b42771b2d65cb9eca2403cf067066cbebcff1",
+      "mitigationRefs": [
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "db024183-3123-4b84-b251-82c04fd8486b",
+      "threatRef": "179e475a-6281-4391-b8b3-6c67e0cd9651",
+      "title": "Sensitive data exposed over plain HTTP",
+      "modelType": "STRIDE",
+      "type": "Information disclosure",
+      "severity": "High",
+      "score": "",
+      "tags": [
+        "network",
+        "privacy"
+      ],
+      "briefDescription": "Personal or financial data is sent over unencrypted HTTP, where anyone on the same network can read it.",
+      "hash": "c1fa14be08ae881626456f0ea54484d87ff6dc0a481a8800b4bba47c87415e9b",
+      "mitigationRefs": [
+        "b68bf372-262c-4b09-934b-e9b298fb43a1"
+      ]
+    },
+    {
+      "id": "59e9061a-536d-4670-b18f-3e9773198104",
+      "threatRef": "48542795-3608-476f-8647-8add91a08af7",
+      "title": "Database contents dumped through injection",
+      "modelType": "STRIDE",
+      "type": "Information disclosure",
+      "severity": "Critical",
+      "score": "",
+      "tags": [
+        "database",
+        "injection"
+      ],
+      "briefDescription": "Attacker uses an injection flaw to extract tables of user records, password hashes or other stored secrets.",
+      "hash": "28f3dacae534a44c4decfb8507602c9f1e82b0b63dcb72085e8c11595a17679b",
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "9120f51c-474d-4d15-b9a8-aa1ec3bb93cd",
+      "threatRef": "d83ba09c-dfb9-4d5f-9320-499f1de3cf90",
+      "title": "Reflected script leaks user data to attacker",
+      "modelType": "STRIDE",
+      "type": "Information disclosure",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "web",
+        "injection"
+      ],
+      "briefDescription": "A crafted link reflects attacker script into the page, which reads data from the page and sends it to an attacker-controlled server.",
+      "hash": "dd8df19a2c28bcefb8174cdd8c9291aa6e0a7ab64748c5d4d0ec3f7d952f67f3",
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    },
+    {
+      "id": "0fe9d00f-85fb-43ce-a40a-32519b2dfebf",
+      "threatRef": "fa701b16-b665-4594-a0b5-d37e3491ee8c",
+      "title": "Expensive queries triggered by crafted input",
+      "modelType": "STRIDE",
+      "type": "Denial of service",
+      "severity": "Medium",
+      "score": "",
+      "tags": [
+        "availability",
+        "database"
+      ],
+      "briefDescription": "Attacker submits input that produces very slow database queries or regular expressions, tying up server resources.",
+      "hash": "0dc550b508d2748986f9c5949209dfcb1921255e9911588531d3670b55db6fff",
+      "mitigationRefs": [
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73",
+        "474432bb-adea-4b96-9086-27e16a296471"
+      ]
+    },
+    {
+      "id": "e3739f32-d881-4010-b70d-246fb779c2e3",
+      "threatRef": "20dc59f1-cee9-4c8b-932c-03e6fa67892c",
+      "title": "Account takeover of a privileged user",
+      "modelType": "STRIDE",
+      "type": "Elevation of privilege",
+      "severity": "Critical",
+      "score": "",
+      "tags": [
+        "authentication",
+        "authorization"
+      ],
+      "briefDescription": "Attacker compromises a single-factor login for a user with elevated permissions and inherits all of their access.",
+      "hash": "03bc723f8f256d8902f1bba72fb4114e89355079b7aa118b9236eda8154ad507",
+      "mitigationRefs": [
+        "ba022b9a-e1f1-4d74-8407-4e03e55806b4",
+        "5c1a2819-72ed-4414-ab10-aa7d0cfb8439"
+      ]
+    },
+    {
+      "id": "3082589d-1090-434e-a5f4-a44ff3b459c2",
+      "threatRef": "6320b668-646b-40dc-b1f8-f03cbdf54197",
+      "title": "Injection used to run commands with service privileges",
+      "modelType": "STRIDE",
+      "type": "Elevation of privilege",
+      "severity": "Critical",
+      "score": "",
+      "tags": [
+        "injection",
+        "authorization"
+      ],
+      "briefDescription": "Attacker exploits an injection flaw to execute commands or queries with the permissions of the application's service account.",
+      "hash": "3866f8864b446681cd4f217fe2f1b4f6cd59cca62b9f4df568c385ce15000fd8",
+      "mitigationRefs": [
+        "474432bb-adea-4b96-9086-27e16a296471",
+        "07f42a0c-a57d-4b28-a452-8bc035ffbc73"
+      ]
+    }
+  ]
 }
